@@ -30,22 +30,32 @@ const Projects = () => {
                             transition={{ delay: index * 0.1 }}
                             className="flex flex-col glass rounded-3xl overflow-hidden group hover:shadow-[0_40px_80px_rgba(0,0,0,0.6)] transition-all duration-700 border border-white/5 hover:border-accent-primary/40 h-full"
                         >
-                            <div className="h-56 bg-gradient-to-br from-[#1a1a1a] to-[#0a0a0a] flex items-center justify-center relative overflow-hidden flex-shrink-0">
-                                <div className="absolute inset-0 bg-accent-primary opacity-0 group-hover:opacity-10 transition-opacity duration-700"></div>
-                                <div className="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-20 pointer-events-none"></div>
+                            <div className="h-64 bg-gradient-to-br from-[#1a1a1a] to-[#0a0a0a] flex items-center justify-center relative overflow-hidden flex-shrink-0">
+                                {project.image ? (
+                                    <img
+                                        src={project.image}
+                                        alt={project.title}
+                                        className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 opacity-60 group-hover:opacity-100"
+                                    />
+                                ) : (
+                                    <>
+                                        <div className="absolute inset-0 bg-accent-primary opacity-0 group-hover:opacity-10 transition-opacity duration-700"></div>
+                                        <div className="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-20 pointer-events-none"></div>
 
-                                <motion.div
-                                    animate={{
-                                        rotate: [0, 5, -5, 0],
-                                    }}
-                                    transition={{
-                                        duration: 10,
-                                        repeat: Infinity,
-                                        ease: "easeInOut"
-                                    }}
-                                >
-                                    <Code2 size={80} className="text-white/10 group-hover:text-accent-primary/60 transition-colors duration-700" />
-                                </motion.div>
+                                        <motion.div
+                                            animate={{
+                                                rotate: [0, 5, -5, 0],
+                                            }}
+                                            transition={{
+                                                duration: 10,
+                                                repeat: Infinity,
+                                                ease: "easeInOut"
+                                            }}
+                                        >
+                                            <Code2 size={80} className="text-white/10 group-hover:text-accent-primary/60 transition-colors duration-700" />
+                                        </motion.div>
+                                    </>
+                                )}
 
                                 <div className="absolute top-4 right-4">
                                     <span className="px-3 py-1 bg-black/40 backdrop-blur-md rounded-full text-[10px] font-bold text-secondary border border-white/5 uppercase tracking-widest">{project.date}</span>

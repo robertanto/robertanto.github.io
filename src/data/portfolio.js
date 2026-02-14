@@ -1,19 +1,28 @@
+export const bio = "Applied Scientist at Amazon Alexa+, specializing in Generative AI and MLOps. PhD in AI, passonate about finance and scaling intelligence.";
+
+export const detailedBio = [
+    "I am an Applied Scientist at Amazon working on AI agents for Alexa+, specializing in Generative AI (LLM fine-tuning, RAG) and MLOps on AWS. I hold a PhD in AI applied to social robotics and am deeply passionate about finance and investing technologies.",
+    "I am a strong advocate for AI-driven productivity, leveraging cutting-edge tools to enhance my daily workflows and technical output. I combine my expertise in deep learning and audio analysis with a focus on building scalable, state-of-the-art AI systems.",
+    "My journey has taken me from academic research in robotics and audio analysis to building production-grade AI systems at Amazon. I thrive at the intersection of research and engineering, transforming complex models into reliable, high-performance features that impact millions of users.",
+    "Outside of my core work, I explore the synergy between AI and finance, constantly looking for ways to innovate in market analysis and automated investing strategies."
+];
+
 export const experiences = [
     {
-        role: "Applied Scientist",
+        role: "Applied Scientist - Alexa",
         company: "Amazon",
         location: "Turin, IT",
-        period: "Feb 2023 - Present",
-        description: "Working as Applied Scientist at Amazon Alexa Devices.",
-        skills: ["Deep Learning", "Audio Analysis", "Speech Processing"]
+        period: "Sep 2024 - Present",
+        description: "Focusing on the design and implementation of Generative AI algorithms, Agents, and LLM fine-tuning. Developing and deploying cutting-edge NLP algorithms for Alexa+ while leveraging AWS SageMaker to enhance MLOps efficiency.",
+        skills: ["GenAI", "LLMs", "MLOps", "NLP", "SageMaker", "AWS", "Alexa+"]
     },
     {
         role: "Machine Learning Researcher",
         company: "Huawei",
         location: "Dublin, IE",
-        period: "Feb 2023 - Present",
-        description: "Design and implementation of Anomaly Detection and Root Cause Analysis algorithms aimed at the development of Autonomous Networks. Collaboration with customers to develop Networking Monitoring Standards (IETF).",
-        skills: ["Anomaly Detection", "Networking", "Autonomous Networks"]
+        period: "Oct 2021 - Jan 2023",
+        description: "Designed and implemented Anomaly Detection and Root Cause Analysis algorithms for Autonomous Networks. Collaborated with customers to develop Networking Monitoring Standards (IETF).",
+        skills: ["Anomaly Detection", "Networking", "Autonomous Networks", "IETF"]
     },
     {
         role: "Applied Scientist Internship",
@@ -58,6 +67,13 @@ export const experiences = [
 ];
 
 export const publications = [
+    {
+        title: "When speed meets intelligence: Scalable conversational NER in an ever-evolving world",
+        authors: "K. Ghonim, A. Roberto, D. Bernardi",
+        journal: "19th Conference of the European Chapter of the Association for Computational Linguistics (EACL)",
+        date: "Jan 2026",
+        link: "https://www.amazon.science/publications/when-speed-meets-intelligence-scalable-conversational-ner-in-an-ever-evolving-world"
+    },
     {
         title: "Identity, Gender, Age, and Emotion Recognition from Speaker Voice with Multi-task Deep Networks for Cognitive Robotics",
         authors: "P. Foggia, A. Greco, A. Roberto, A. Saggese, M. Vento",
@@ -146,6 +162,14 @@ export const publications = [
 
 export const projects = [
     {
+        title: "Portfolio X-Ray 📊",
+        tech: ["Python", "Web Scraping", "Financial Analysis"],
+        description: "A Python-based tool designed to analyze investment portfolios with a specific focus on 'looking through' iShares ETFs. It scrapes underlying holdings from iShares, aggregates them with manual assets (Crypto, Cash, etc.), and provides a deep-dive interactive dashboard.",
+        link: "https://github.com/robertanto/Portfolio-X-Ray",
+        image: "https://raw.githubusercontent.com/robertanto/Portfolio-X-Ray/master/assets/global.png",
+        date: "Feb 2026"
+    },
+    {
         title: "ANTAGONIST - Time Series Tagging",
         tech: ["Python", "Grafana", "PostgreSQL"],
         description: "AnTagOnIst (Anomaly Tagging On hIstorical data) is a tool that supports the visual analysis and the tagging of anomalies on telemetry data. It provides a user-friendly interface to 'Tag' anomalous data on multiple telemetry metrics.",
@@ -163,6 +187,7 @@ export const projects = [
         tech: ["Python"],
         description: "Python implementation of a Face Recognition system working with just ONE image per face. Works in an open-set configuration to reject unknown people.",
         link: "https://github.com/robertanto/Open-Set-One-Shot-Face-Recognition",
+        image: "https://raw.githubusercontent.com/robertanto/Open-Set-One-Shot-Face-Recognition/master/demo.png",
         date: "May 2021"
     },
     {
@@ -170,6 +195,46 @@ export const projects = [
         tech: ["Python"],
         description: "Python implementation of a Sound Event Detection system working in real time.",
         link: "https://github.com/robertanto/Real-Time-Sound-Event-Detection",
+        image: "https://raw.githubusercontent.com/robertanto/Real-Time-Sound-Event-Detection/master/demo.png",
         date: "May 2021"
+    }
+];
+
+export const certifications = [
+    {
+        title: "Finance for Managers",
+        issuer: "IESE Business School",
+        date: "Jan 2026",
+        id: "B9C41B3B6EFW",
+        link: "https://coursera.org/share/516506d71860e8475935d727de77a6ba"
+    },
+    {
+        title: "Accounting: Principles of Financial Accounting",
+        issuer: "IESE Business School",
+        date: "Dec 2025",
+        id: "2NFV9ET6X8XX",
+        link: "https://www.coursera.org/account/accomplishments/verify/2NFV9ET6X8XX"
+    },
+    {
+        title: "Building Generative AI Applications Using Amazon Bedrock",
+        issuer: "Amazon Web Services (AWS)",
+        date: "Aug 2025",
+        skills: ["AI Agents", "AWS", "Generative AI"]
+    },
+    {
+        title: "AWS Technical Essentials",
+        issuer: "Amazon Web Services (AWS)",
+        date: "Dec 2024",
+        skills: ["AWS", "Cloud Computing"]
+    }
+];
+
+export const patents = [
+    {
+        title: "System and method of determining set of alerts by runtime network monitoring",
+        organization: "Huawei",
+        date: "Dec 2025",
+        link: "https://patents.google.com/patent/WO2025261595A1/en?oq=WO2025261595A1",
+        description: "A method of determining a set of alerts to be deployed to a runtime network monitoring system using SLIs and network level metrics."
     }
 ];

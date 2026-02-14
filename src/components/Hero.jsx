@@ -2,6 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { ChevronDown, ArrowRight, Zap } from 'lucide-react';
 import profileImg from '../assets/profile.png';
+import { bio } from '../data/portfolio';
 
 const Hero = () => {
     return (
@@ -34,18 +35,17 @@ const Hero = () => {
                             animate={{ opacity: 1, y: 0 }}
                             transition={{ duration: 0.8, delay: 0.2 }}
                         >
-                            Decoding <span className="text-accent-primary italic">Intelligence</span><br />
-                            that matters.
+                            Architecting <span className="text-accent-primary italic font-serif">Intelligence</span><br />
+                            at scale.
                         </motion.h1>
 
                         <motion.p
-                            className="text-lg md:text-xl lg:text-2xl text-secondary mb-12 max-w-2xl leading-relaxed"
+                            className="text-xl md:text-2xl lg:text-2xl text-secondary mb-12 max-w-2xl leading-relaxed font-medium"
                             initial={{ opacity: 0, y: 20 }}
                             animate={{ opacity: 1, y: 0 }}
                             transition={{ duration: 0.8, delay: 0.4 }}
                         >
-                            I specialize in Machine Learning systems applied to Audio and Language analysis.
-                            Transforming research into real-world applications at scale.
+                            {bio}
                         </motion.p>
 
                         <motion.div
