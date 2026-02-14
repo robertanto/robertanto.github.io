@@ -112,7 +112,7 @@ const Hero = () => {
                 animate={{ opacity: 1 }}
                 transition={{ delay: 1.5, duration: 1, repeat: Infinity, repeatType: "reverse" }}
                 onClick={() => {
-                    const nextSection = document.getElementById('experience');
+                    const nextSection = document.getElementById('about');
                     if (nextSection) {
                         nextSection.scrollIntoView({ behavior: 'smooth' });
                     }
