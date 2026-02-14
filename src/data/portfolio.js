@@ -32,6 +32,14 @@ export const experiences = [
         skills: ["Biometrics", "Speaker ID", "Research"]
     },
     {
+        role: "Erasmus research experience",
+        company: "Rijksuniversiteit Groningen",
+        location: "Groningen, NL",
+        period: "Sep 2018 - Dec 2018",
+        description: "Erasmus period in collaboration with the Intelligent Systems research group on the topic 'Financial time series forecasting'.",
+        skills: ["Time Series Forecasting", "Machine Learning", "Research"]
+    },
+    {
         role: "Research Grant",
         company: "University of Salerno",
         location: "Salerno, IT",
@@ -95,6 +103,44 @@ export const publications = [
         journal: "Joint IAPR International Workshops (SSPR/SPR)",
         date: "Apr 2021",
         link: "https://link.springer.com/chapter/10.1007/978-3-030-73973-7_12"
+    },
+    {
+        title: "Which are the factors affecting the performance of audio surveillance systems?",
+        authors: "A. Greco, A. Roberto, A. Saggese, M. Vento",
+        journal: "25th International Conference on Pattern Recognition (ICPR)",
+        date: "Jan 2021",
+        link: "https://ieeexplore.ieee.org/abstract/document/9412573"
+    },
+    {
+        title: "DENet: a deep architecture for audio surveillance applications",
+        authors: "A. Greco, A. Roberto, A. Saggese, M. Vento",
+        journal: "Journal of Neural Computing and Applications, Springer",
+        date: "Jan 2021",
+        link: "https://link.springer.com/article/10.1007/s00521-020-05572-5",
+        extra: [
+            { label: "Github", link: "https://github.com/MiviaLab/DENet" }
+        ]
+    },
+    {
+        title: "A deep convolutionary network for automatic detection of audio events",
+        authors: "A. Roberto, A. Saggese, M. Vento",
+        journal: "3rd International Conference on Applications of Intelligent Systems",
+        date: "Jan 2020",
+        link: "https://dl.acm.org/doi/abs/10.1145/3378184.3378186"
+    },
+    {
+        title: "Emotion analysis from faces for social robotics",
+        authors: "A. Greco, A. Roberto, A. Saggese, M. Vento, V. Vigilante",
+        journal: "IEEE International Conference on Systems, Man and Cybernetics (SMC)",
+        date: "Oct 2019",
+        link: "https://ieeexplore.ieee.org/abstract/document/8914039"
+    },
+    {
+        title: "A Challenging Voice Dataset for Robotic Applications in Noisy Environments",
+        authors: "A. Roberto, A. Saggese, M. Vento",
+        journal: "International Conference on Computer Analysis of Images and Patterns",
+        date: "Sep 2019",
+        link: "https://link.springer.com/chapter/10.1007/978-3-030-29891-3_31"
     }
 ];
 

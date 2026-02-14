@@ -62,7 +62,7 @@ const Hero = () => {
                                 <ArrowRight size={20} />
                             </a>
                             <a
-                                href="https://github.com/robertanto/robertanto.github.io/raw/master/files/resume.pdf"
+                                href="/resume.pdf"
                                 target="_blank"
                                 rel="noreferrer"
                                 className="px-10 py-4 glass hover:bg-white/10 text-white rounded-xl font-bold transition-all transform hover:scale-105"

@@ -51,12 +51,12 @@ const Publications = () => {
                                     </div>
                                 </div>
 
-                                <div className="flex flex-col gap-4 shrink-0 w-full lg:w-48">
+                                <div className="flex flex-col gap-4 shrink-0 w-full lg:w-48 relative z-10">
                                     <a
                                         href={pub.link}
                                         target="_blank"
-                                        rel="noreferrer"
-                                        className="flex justify-center items-center gap-3 px-6 py-4 bg-white/5 hover:bg-white/10 border border-white/5 rounded-2xl text-md font-bold text-white transition-all transform hover:-translate-y-1"
+                                        rel="noopener noreferrer"
+                                        className="flex justify-center items-center gap-3 px-6 py-4 bg-white/5 hover:bg-accent-primary/10 border border-white/5 hover:border-accent-primary/40 rounded-2xl text-md font-bold text-white transition-all transform hover:scale-105 pointer-events-auto"
                                     >
                                         <FileText size={20} />
                                         Full Paper
@@ -67,10 +67,10 @@ const Publications = () => {
                                             key={i}
                                             href={item.link}
                                             target="_blank"
-                                            rel="noreferrer"
-                                            className="flex justify-center items-center gap-3 px-6 py-4 bg-accent-primary/10 hover:bg-accent-primary/20 border border-accent-primary/20 rounded-2xl text-md font-bold text-accent-primary transition-all transform hover:-translate-y-1 shadow-[0_4px_20px_rgba(59,130,246,0.1)]"
+                                            rel="noopener noreferrer"
+                                            className="flex justify-center items-center gap-3 px-6 py-4 bg-accent-primary/10 hover:bg-accent-primary/20 border border-accent-primary/20 rounded-2xl text-md font-bold text-accent-primary transition-all transform hover:scale-105 shadow-[0_4px_20px_rgba(59,130,246,0.1)] pointer-events-auto"
                                         >
-                                            {item.label.includes('Code') ? <Github size={20} /> : <ExternalLink size={20} />}
+                                            {item.label.toLowerCase().includes('code') || item.label.toLowerCase().includes('github') ? <Github size={20} /> : <ExternalLink size={20} />}
                                             {item.label.split(' ')[0]}
                                         </a>
                                     ))}
