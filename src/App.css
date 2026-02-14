@@ -1,0 +1,28 @@
+/* Main App styles */
+.app {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+section {
+  position: relative;
+}
+
+/* Custom link styles */
+.nav-link {
+  position: relative;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background-color: var(--color-accent-primary);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
