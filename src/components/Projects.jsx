@@ -14,9 +14,9 @@ const Projects = () => {
                     initial={{ opacity: 0, y: 20 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
-                    className="mb-20 text-center"
+                    className="mb-12 md:mb-20 text-center"
                 >
-                    <h2 className="text-4xl md:text-5xl font-bold mb-4 tracking-tight">Technical <span className="text-accent-primary">Projects</span></h2>
+                    <h2 className="text-3xl md:text-5xl font-bold mb-4 tracking-tight">Technical <span className="text-accent-primary">Projects</span></h2>
                     <div className="h-1.5 w-24 bg-accent-primary mx-auto rounded-full shadow-[0_0_15px_rgba(59,130,246,0.5)]"></div>
                 </motion.div>
 
@@ -30,7 +30,7 @@ const Projects = () => {
                             transition={{ delay: index * 0.1 }}
                             className="flex flex-col glass rounded-3xl overflow-hidden group hover:shadow-[0_40px_80px_rgba(0,0,0,0.6)] transition-all duration-700 border border-white/5 hover:border-accent-primary/40 h-full"
                         >
-                            <div className="h-64 bg-gradient-to-br from-[#1a1a1a] to-[#0a0a0a] flex items-center justify-center relative overflow-hidden flex-shrink-0">
+                            <div className="h-48 md:h-64 bg-gradient-to-br from-[#1a1a1a] to-[#0a0a0a] flex items-center justify-center relative overflow-hidden flex-shrink-0">
                                 {project.image ? (
                                     <img
                                         src={project.image}
@@ -52,7 +52,7 @@ const Projects = () => {
                                                 ease: "easeInOut"
                                             }}
                                         >
-                                            <Code2 size={80} className="text-white/10 group-hover:text-accent-primary/60 transition-colors duration-700" />
+                                            <Code2 size={60} className="md:size-[80px] text-white/10 group-hover:text-accent-primary/60 transition-colors duration-700" />
                                         </motion.div>
                                     </>
                                 )}
@@ -62,16 +62,16 @@ const Projects = () => {
                                 </div>
                             </div>
 
-                            <div className="p-10 flex flex-col flex-1">
-                                <h3 className="text-3xl font-bold text-white mb-4 group-hover:text-accent-primary transition-colors cursor-default tracking-tight">{project.title}</h3>
+                            <div className="p-6 md:p-10 flex flex-col flex-1">
+                                <h3 className="text-2xl md:text-3xl font-bold text-white mb-3 md:mb-4 group-hover:text-accent-primary transition-colors cursor-default tracking-tight">{project.title}</h3>
 
-                                <p className="text-secondary text-lg mb-8 flex-1 leading-relaxed font-light italic opacity-80 group-hover:opacity-100 transition-opacity">
+                                <p className="text-secondary text-base md:text-lg mb-6 md:mb-8 flex-1 leading-relaxed font-light italic opacity-80 group-hover:opacity-100 transition-opacity">
                                     {project.description}
                                 </p>
 
-                                <div className="flex flex-wrap gap-2 mb-10">
+                                <div className="flex flex-wrap gap-2 mb-8 md:mb-10">
                                     {project.tech.map(t => (
-                                        <span key={t} className="px-3 py-1 bg-white/5 border border-white/10 rounded-lg text-xs font-bold text-muted uppercase tracking-tighter">
+                                        <span key={t} className="px-2.5 py-1 bg-white/5 border border-white/10 rounded-lg text-[10px] md:text-xs font-bold text-muted uppercase tracking-tighter">
                                             {t}
                                         </span>
                                     ))}
@@ -82,13 +82,13 @@ const Projects = () => {
                                         href={project.link}
                                         target="_blank"
                                         rel="noreferrer"
-                                        className="inline-flex items-center gap-3 text-lg font-bold text-white hover:text-accent-primary transition-all group/link w-fit"
+                                        className="inline-flex items-center gap-2.5 md:gap-3 text-base md:text-lg font-bold text-white hover:text-accent-primary transition-all group/link w-fit"
                                     >
                                         <div className="p-2 bg-white/5 rounded-lg group-hover/link:bg-accent-primary/10 transition-colors">
-                                            <Github size={24} />
+                                            <Github size={20} className="md:size-[24px]" />
                                         </div>
                                         Explore Codebase
-                                        <ExternalLink size={18} className="translate-x-0 group-hover/link:translate-x-1 opacity-0 group-hover/link:opacity-100 transition-all" />
+                                        <ExternalLink size={16} className="translate-x-0 group-hover/link:translate-x-1 opacity-0 group-hover/link:opacity-100 transition-all" />
                                     </a>
                                 )}
                             </div>

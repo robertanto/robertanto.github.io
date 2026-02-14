@@ -31,7 +31,7 @@ const Navbar = () => {
 
   return (
     <>
-      <nav className={`fixed top-0 left-0 w-full z-[100] transition-all duration-500 ${scrolled ? 'bg-bg-primary/90 backdrop-blur-xl border-b border-white/10 py-4' : 'bg-transparent py-8'}`}>
+      <nav className={`fixed top-0 left-0 w-full z-[100] transition-all duration-500 ${scrolled ? 'bg-bg-primary/90 backdrop-blur-xl border-b border-white/10 py-3 md:py-4' : 'bg-transparent py-6 md:py-8'}`}>
         <div className="container mx-auto px-6 flex justify-between items-center">
           <motion.a
             href="#home"
@@ -108,14 +108,14 @@ const Navbar = () => {
               animate={{ opacity: 1, x: 0 }}
               exit={{ opacity: 0, x: '100%' }}
               transition={{ type: 'spring', damping: 25, stiffness: 200 }}
-              className="fixed top-0 right-0 w-full h-full bg-[#0a0a0a] z-[200] flex flex-col pt-32 px-10 lg:hidden shadow-2xl"
+              className="fixed top-0 right-0 w-full h-full bg-[#0a0a0a] z-[200] flex flex-col pt-24 md:pt-32 px-8 md:px-10 lg:hidden shadow-2xl"
             >
-              <div className="flex flex-col gap-10">
+              <div className="flex flex-col gap-6 md:gap-10">
                 {navLinks.map((link) => (
                   <a
                     key={link.name}
                     href={link.href}
-                    className="text-4xl font-bold text-white hover:text-accent-primary transition-colors"
+                    className="text-3xl md:text-4xl font-bold text-white hover:text-accent-primary transition-colors"
                     onClick={() => setIsOpen(false)}
                   >
                     {link.name}

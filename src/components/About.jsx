@@ -16,9 +16,9 @@ const About = () => {
                     initial={{ opacity: 0, y: 20 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
-                    className="mb-20"
+                    className="mb-12 md:mb-20"
                 >
-                    <h2 className="text-4xl md:text-5xl font-bold mb-4 tracking-tight">Technical <span className="text-accent-primary italic">Biography</span></h2>
+                    <h2 className="text-3xl md:text-5xl font-bold mb-4 tracking-tight">Technical <span className="text-accent-primary italic">Biography</span></h2>
                     <div className="h-1.5 w-24 bg-accent-primary rounded-full shadow-[0_0_15px_rgba(59,130,246,0.5)]"></div>
                 </motion.div>
 
@@ -28,12 +28,12 @@ const About = () => {
                         whileInView={{ opacity: 1, x: 0 }}
                         viewport={{ once: true }}
                         transition={{ duration: 0.8 }}
-                        className="space-y-8"
+                        className="space-y-6 md:space-y-8"
                     >
                         {detailedBio.map((paragraph, index) => (
                             <p
                                 key={index}
-                                className="text-lg md:text-xl text-secondary leading-relaxed font-light"
+                                className="text-base md:text-xl text-secondary leading-relaxed font-light"
                             >
                                 {paragraph}
                             </p>
@@ -53,12 +53,12 @@ const About = () => {
                             { title: "Deep Learning", desc: "Expertise in audio analysis, speech processing, and multi-modal models.", icon: User },
                             { title: "Finance Tech", desc: "Pioneering AI applications in automated trading and financial analysis.", icon: Rocket }
                         ].map((card, i) => (
-                            <div key={i} className="glass p-8 rounded-3xl border border-white/5 hover:border-accent-primary/20 transition-all duration-500 group">
-                                <div className="p-3 bg-accent-primary/10 rounded-2xl text-accent-primary w-fit mb-6 group-hover:bg-accent-primary group-hover:text-white transition-colors">
-                                    <card.icon size={24} />
+                            <div key={i} className="glass p-6 md:p-8 rounded-3xl border border-white/5 hover:border-accent-primary/20 transition-all duration-500 group">
+                                <div className="p-2.5 md:p-3 bg-accent-primary/10 rounded-2xl text-accent-primary w-fit mb-4 md:mb-6 group-hover:bg-accent-primary group-hover:text-white transition-colors">
+                                    <card.icon size={20} className="md:size-[24px]" />
                                 </div>
-                                <h3 className="text-xl font-bold mb-3">{card.title}</h3>
-                                <p className="text-sm text-muted leading-relaxed font-medium">{card.desc}</p>
+                                <h3 className="text-lg md:text-xl font-bold mb-2 md:mb-3">{card.title}</h3>
+                                <p className="text-xs md:text-sm text-muted leading-relaxed font-medium">{card.desc}</p>
                             </div>
                         ))}
                     </motion.div>
